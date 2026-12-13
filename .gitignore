@@ -7,7 +7,6 @@ node_modules
 .env.*
 !.env.example
 .DS_Store
-<<<<<<< before updating
 *.tsbuildinfo
 .deps/
 firmware/build/
@@ -16,8 +15,6 @@ firmware/build/
 _autosave-*
 /BACKGROUND.md
 /ROADMAP.md
-=======
 
 # Documentation
 docs/superpowers
->>>>>>> after updating
